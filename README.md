@@ -9,9 +9,9 @@
 
 # 📖 About Me
 
-**Full Stack Web Developer · Film Director · Building AI production tooling**
+**Full Stack Web Developer · AI Researcher · Building Production Tooling**
 
-Combat Veteran - Now I direct film, I write code, and lately those two things have collapsed
+Combat Veteran - Now I direct film on the side & write code. Lately those two have collapsed
 into one job. I'm currently directing a thriller/horror feature using a multi-agent AI
 production pipeline — and building the tooling I kept wishing existed while making it.
 
@@ -105,7 +105,6 @@ Findings from live generation testing that shaped the tool:
 ![Antigravity](./profile/badges/antigravity.svg)
 ![Codex](./profile/badges/codex.svg)
 ![Grok Build](./profile/badges/grok.svg)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 **AI production pipeline**
 
